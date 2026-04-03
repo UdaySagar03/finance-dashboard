@@ -1,16 +1,69 @@
-# React + Vite
+# Finance Dashboard UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive finance dashboard built using React and JavaScript. The application allows users to track financial activity, visualize spending patterns, and interact with transaction data through a clean and structured interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Live Demo
 
-## React Compiler
+https://finance-dashboard-ochre-six.vercel.app/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Core Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Dashboard Overview
+- Displays key financial metrics: Total Balance, Income, and Expenses
+- Uses summary cards for quick insights
+
+### Time-Based Visualization
+- Line chart representing balance trend over time
+- Helps understand financial flow across dates
+
+### Categorical Visualization
+- Pie chart showing spending distribution by category
+- Highlights where most expenses occur
+
+### Transactions
+- Displays detailed transaction list including:
+  - Date
+  - Amount
+  - Category
+  - Type (Income / Expense)
+
+### Transaction Filtering
+- Filter transactions based on type (Income or Expense)
+
+### Transaction Search
+- Search transactions by category for quick access
+
+### Role-Based UI
+- Viewer: Can view all data
+- Admin: Can access additional actions (UI-level simulation)
+
+### Insights Section
+- Identifies highest spending category
+- Displays total expense summary
+- Provides basic financial observation
+
+### State Management
+- Managed using React hooks (`useState`, `useEffect`)
+- Keeps UI responsive and data-driven
+
+### Responsive Design
+- Layout adapts to different screen sizes
+- Uses flexible grid and layout system
+
+---
+
+## Tech Stack
+
+- React (UI Library)
+- JavaScript (ES6)
+- Vite (Build Tool)
+- Recharts (Data Visualization)
+- CSS (Custom Styling)
+
+---
+
+## Project Structure
